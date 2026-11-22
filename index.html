@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hordazo — Política de privacidad</title>
+<style>
+  :root { color-scheme: light dark; --tinta:#2A1B12; --papel:#FFF8EF; --suave:#6B5647; --marca:#B4441A; }
+  @media (prefers-color-scheme: dark) {
+    :root { --tinta:#F6EBDD; --papel:#1D1510; --suave:#BBA899; --marca:#FF9A5C; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:2rem 1.25rem 4rem; background:var(--papel); color:var(--tinta);
+         font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; }
+  header { display:flex; align-items:center; justify-content:space-between; gap:1rem;
+           max-width:42rem; margin:0 auto 2rem; flex-wrap:wrap; }
+  .marca { font-weight:800; font-size:1.35rem; color:var(--marca); letter-spacing:-.02em; }
+  nav { display:flex; gap:.25rem; }
+  nav button { font:inherit; font-size:.85rem; font-weight:600; cursor:pointer;
+               padding:.35rem .7rem; border-radius:999px; border:1px solid var(--suave);
+               background:transparent; color:var(--suave); }
+  nav button[aria-current="true"] { background:var(--marca); border-color:var(--marca); color:#fff; }
+  h1 { font-size:1.6rem; line-height:1.25; margin:0 0 .35rem; letter-spacing:-.02em; }
+  h2 { font-size:1.05rem; margin:2rem 0 .4rem; }
+  .fecha { color:var(--suave); font-size:.9rem; margin:0 0 1.5rem; }
+  .intro { font-size:1.1rem; }
+  p, ul { margin:0 0 .9rem; }
+  ul { padding-left:1.2rem; }
+  li { margin:0 0 .3rem; }
+  a { color:var(--marca); overflow-wrap:anywhere; }
+  footer { max-width:42rem; margin:3rem auto 0; padding-top:1.25rem;
+           border-top:1px solid color-mix(in srgb, var(--suave) 35%, transparent);
+           color:var(--suave); font-size:.85rem; }
+</style>
+</head>
+<body>
+<header>
+<span class="marca">Hordazo</span>
+<nav aria-label="Idioma"><button type="button" data-ir="es">ES</button><button type="button" data-ir="en">EN</button><button type="button" data-ir="pt">PT</button></nav>
+</header>
+<main>
+<article lang="es" data-idioma="es" hidden>
+<h1>Política de privacidad</h1>
+<p class="fecha">Última revisión: 2026-11-22</p>
+<p class="intro"><strong>En resumen:</strong> Hordazo es gratis, no tiene anuncios ni compras, no te pide ningún dato y no hay cuenta ni registro. Tu progreso se queda guardado en el teléfono. Solo si juegas un reto con amigos, tu nombre de jugador y tus puntos de ese reto viajan por un servidor de Google (Firebase) y se borran solos a los 14 días.</p>
+<h2>Qué datos recogemos</h2>
+<p>No pedimos nombre real, edad, correo, teléfono ni contactos, y no hay inicio de sesión. Hordazo no tiene analítica, ni anuncios, ni SDK de terceros que recojan datos. Jugando la campaña, el desafío del día o el modo infinito, no sale nada del teléfono.</p>
+<h2>Retos con amigos</h2>
+<p>Si eliges crear o unirte a un reto (hasta 4 jugadores juegan el mismo nivel con un código de 5 letras), la app guarda en Google Cloud Firestore (Firebase, de Google), cifrado en tránsito:</p>
+<ul>
+<li>un identificador al azar que la app crea la primera vez y guarda en el teléfono (no es tu nombre ni el del teléfono);</li>
+<li>el nombre de jugador que tú escribes (hasta 14 letras; puede ser un apodo);</li>
+<li>tu resultado en ese reto: puntos, zombis tumbados, segundos, estrellas y si ganaste.</li>
+</ul>
+<p>Solo lo ve quien tenga el código del reto (las personas a quienes tú se lo diste): no hay chat, no hay buscador de jugadores y los retos no se pueden listar. Se usa únicamente para armar la tabla del reto, no se vende ni se comparte con nadie, y se borra solo a los 14 días. Si no juegas retos, no se guarda nada de esto.</p>
+<p>El botón COMPARTIR manda el código del reto por la hoja de compartir del teléfono a la app que tú elijas: nosotros no recibimos ese mensaje.</p>
+<h2>Qué se guarda en el teléfono</h2>
+<p>Tu progreso (niveles, estrellas, monedas, mejoras del arsenal, misiones del día y récord del modo infinito), tus preferencias (sonido, música y vibración) y, si juegas retos, el identificador al azar, tu nombre de jugador y los códigos de tus retos. Viven en el almacenamiento de la app: no se suben ni se sincronizan (salvo lo del reto, explicado arriba).</p>
+<h2>Permisos que pide la app</h2>
+<p>Internet (solo para los retos con amigos) y vibración. No pide micrófono, cámara, ubicación, notificaciones ni acceso a tus archivos o contactos. Todo menos los retos se juega sin conexión.</p>
+<h2>Edad</h2>
+<p>Hordazo es un juego para mayores de 13 años. No está dirigido a menores de 13 y no recogemos a sabiendas datos de ellos. Si crees que un menor de 13 lo está usando, escríbenos y te ayudamos a borrar sus datos.</p>
+<h2>Cómo borrar los datos</h2>
+<p>Desinstala la app o borra sus datos: el progreso y las preferencias no tienen copia fuera del teléfono, así que se borran del todo. Los retos se borran solos a los 14 días; si quieres que borremos uno antes, escríbenos con su código.</p>
+<h2>Cambios en esta política</h2>
+<p>Si una versión futura cambiara algo de esto, se actualiza este texto y la fecha de revisión de arriba.</p>
+<h2>Contacto</h2>
+<p>Para cualquier duda sobre privacidad, escribe a <a href="mailto:contacto@gusmarstudios.com">contacto@gusmarstudios.com</a>.</p>
+</article>
+<article lang="en" data-idioma="en" hidden>
+<h1>Privacy policy</h1>
+<p class="fecha">Last reviewed: 2026-11-22</p>
+<p class="intro"><strong>The short version:</strong> Hordazo is free, has no ads and no purchases, asks you for no data, and has no account or sign-up. Your progress stays saved on the phone. Only if you play a challenge with friends do your player name and your score in that challenge travel through a Google server (Firebase), and they are deleted automatically after 14 days.</p>
+<h2>What data we collect</h2>
+<p>We do not ask for your real name, age, email, phone number or contacts, and there is no sign-in. Hordazo has no analytics, no ads and no third-party SDKs that collect data. When you play the campaign, the daily challenge or the endless mode, nothing leaves the phone.</p>
+<h2>Challenges with friends</h2>
+<p>If you choose to create or join a challenge (up to 4 players play the same level with a 5-letter code), the app stores in Google Cloud Firestore (Firebase, by Google), encrypted in transit:</p>
+<ul>
+<li>a random identifier the app creates the first time and keeps on the phone (it is not your name or the phone's);</li>
+<li>the player name you type (up to 14 letters; it can be a nickname);</li>
+<li>your result in that challenge: points, zombies defeated, seconds, stars and whether you won.</li>
+</ul>
+<p>Only people who have the challenge code (the people you gave it to) can see it: there is no chat, no player search and challenges cannot be listed. It is used only to build the challenge's scoreboard, it is never sold or shared with anyone, and it is deleted automatically after 14 days. If you do not play challenges, none of this is stored.</p>
+<p>The SHARE button sends the challenge code through the phone's share sheet to the app you choose: we do not receive that message.</p>
+<h2>What is stored on the phone</h2>
+<p>Your progress (levels, stars, coins, arsenal upgrades, daily missions and endless-mode record), your preferences (sound, music and vibration) and, if you play challenges, the random identifier, your player name and your challenge codes. They live in the app's storage: they are not uploaded or synced (except for the challenge data explained above).</p>
+<h2>Permissions the app asks for</h2>
+<p>Internet (only for challenges with friends) and vibration. It does not ask for the microphone, camera, location, notifications or access to your files or contacts. Everything except challenges works offline.</p>
+<h2>Age</h2>
+<p>Hordazo is a game for ages 13 and up. It is not directed at children under 13 and we do not knowingly collect data from them. If you believe a child under 13 is using it, write to us and we will help you delete their data.</p>
+<h2>How to delete your data</h2>
+<p>Uninstall the app or clear its data: progress and preferences have no copy outside the phone, so they are deleted completely. Challenges are deleted automatically after 14 days; if you want us to delete one sooner, write to us with its code.</p>
+<h2>Changes to this policy</h2>
+<p>If a future version changes any of this, this text and the review date above are updated.</p>
+<h2>Contact</h2>
+<p>For any privacy question, write to <a href="mailto:contacto@gusmarstudios.com">contacto@gusmarstudios.com</a>.</p>
+</article>
+<article lang="pt" data-idioma="pt" hidden>
+<h1>Política de privacidade</h1>
+<p class="fecha">Última revisão: 2026-11-22</p>
+<p class="intro"><strong>Em resumo:</strong> Hordazo é grátis, não tem anúncios nem compras, não pede nenhum dado e não tem conta nem cadastro. Seu progresso fica salvo no celular. Só se você jogar um desafio com amigos, seu nome de jogador e seus pontos nesse desafio passam por um servidor do Google (Firebase) e são apagados sozinhos após 14 dias.</p>
+<h2>Quais dados coletamos</h2>
+<p>Não pedimos nome real, idade, e-mail, telefone nem contatos, e não há login. Hordazo não tem análise, nem anúncios, nem SDKs de terceiros que coletem dados. Jogando a campanha, o desafio do dia ou o modo infinito, nada sai do celular.</p>
+<h2>Desafios com amigos</h2>
+<p>Se você criar ou entrar em um desafio (até 4 jogadores jogam a mesma fase com um código de 5 letras), o app guarda no Google Cloud Firestore (Firebase, do Google), criptografado em trânsito:</p>
+<ul>
+<li>um identificador aleatório que o app cria na primeira vez e guarda no celular (não é seu nome nem o do celular);</li>
+<li>o nome de jogador que você digita (até 14 letras; pode ser um apelido);</li>
+<li>seu resultado nesse desafio: pontos, zumbis derrubados, segundos, estrelas e se você venceu.</li>
+</ul>
+<p>Só vê quem tiver o código do desafio (as pessoas a quem você o passou): não há chat, nem busca de jogadores, e os desafios não podem ser listados. É usado apenas para montar o placar do desafio, não é vendido nem compartilhado com ninguém e é apagado sozinho após 14 dias. Se você não jogar desafios, nada disso é guardado.</p>
+<p>O botão COMPARTILHAR envia o código do desafio pela folha de compartilhamento do celular para o app que você escolher: nós não recebemos essa mensagem.</p>
+<h2>O que fica salvo no celular</h2>
+<p>Seu progresso (fases, estrelas, moedas, melhorias do arsenal, missões do dia e recorde do modo infinito), suas preferências (som, música e vibração) e, se você jogar desafios, o identificador aleatório, seu nome de jogador e os códigos dos seus desafios. Ficam no armazenamento do app: não são enviados nem sincronizados (exceto os dados do desafio, explicados acima).</p>
+<h2>Permissões que o app pede</h2>
+<p>Internet (só para os desafios com amigos) e vibração. Não pede microfone, câmera, localização, notificações nem acesso aos seus arquivos ou contatos. Tudo, exceto os desafios, funciona sem conexão.</p>
+<h2>Idade</h2>
+<p>Hordazo é um jogo para maiores de 13 anos. Não é dirigido a menores de 13 e não coletamos dados deles conscientemente. Se você acha que um menor de 13 está usando, escreva para nós e ajudamos a apagar os dados.</p>
+<h2>Como apagar os dados</h2>
+<p>Desinstale o app ou apague os dados dele: o progresso e as preferências não têm cópia fora do celular, então são apagados por completo. Os desafios são apagados sozinhos após 14 dias; se quiser que apaguemos um antes, escreva para nós com o código.</p>
+<h2>Mudanças nesta política</h2>
+<p>Se uma versão futura mudar algo disto, este texto e a data de revisão acima são atualizados.</p>
+<h2>Contato</h2>
+<p>Para qualquer dúvida sobre privacidade, escreva para <a href="mailto:contacto@gusmarstudios.com">contacto@gusmarstudios.com</a>.</p>
+</article>
+</main>
+<footer>Hordazo · <a href="mailto:contacto@gusmarstudios.com">contacto@gusmarstudios.com</a></footer>
+<script>
+var arts = document.querySelectorAll('[data-idioma]');
+var btns = document.querySelectorAll('[data-ir]');
+function mostrar(i) {
+arts.forEach(function (a) { a.hidden = a.dataset.idioma !== i; });
+btns.forEach(function (b) { b.setAttribute('aria-current', String(b.dataset.ir === i)); });
+document.documentElement.lang = i;
+}
+btns.forEach(function (b) { b.addEventListener('click', function () { mostrar(b.dataset.ir); }); });
+// Arranca en el idioma del navegador si lo tenemos; si no, español.
+var pref = (navigator.language || 'es').slice(0, 2);
+mostrar(["es","en","pt"].indexOf(pref) >= 0 ? pref : 'es');
+</script>
+</body>
+</html>
