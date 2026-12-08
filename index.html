@@ -42,10 +42,10 @@
 <main>
 <article lang="es" data-idioma="es" hidden>
 <h1>Política de privacidad</h1>
-<p class="fecha">Última revisión: 2026-11-24</p>
-<p class="intro"><strong>En resumen:</strong> Hordazo es gratis y se financia con anuncios de Google AdMob. Nosotros no te pedimos ningún dato, no hay cuenta ni registro, y tu progreso se queda guardado en el teléfono. Solo si juegas un reto con amigos, tu nombre de jugador y tus puntos de ese reto viajan por un servidor de Google (Firebase) y se borran solos a los 14 días. Para mostrar los anuncios, el SDK de Google recoge algunos datos del dispositivo; aquí explicamos cuáles y cómo controlarlos.</p>
+<p class="fecha">Última revisión: 2026-12-08</p>
+<p class="intro"><strong>En resumen:</strong> Hordazo es gratis y se financia con anuncios de Google AdMob. Nosotros no te pedimos ningún dato, no hay cuenta ni registro, y tu progreso se queda guardado en el teléfono. Solo si juegas un reto con amigos, tu nombre de jugador y tus puntos de ese reto viajan por un servidor de Google (Firebase) y se borran solos a los 14 días. Para saber cómo se juega y arreglar los fallos, la app usa Google Analytics y Crashlytics (Firebase, de Google), sin tu nombre. Para mostrar los anuncios, el SDK de Google recoge algunos datos del dispositivo; aquí explicamos cuáles y cómo controlarlos.</p>
 <h2>Qué datos recogemos</h2>
-<p>No pedimos nombre real, edad, correo, teléfono ni contactos, y no hay inicio de sesión. Hordazo no tiene analítica propia. Jugando la campaña, el desafío del día o el modo infinito, no sale nada del teléfono salvo lo de los anuncios (abajo).</p>
+<p>No pedimos nombre real, edad, correo, teléfono ni contactos, y no hay inicio de sesión. Jugando la campaña, el desafío del día o el modo infinito, del teléfono solo salen las estadísticas de uso y de fallos y lo de los anuncios (las dos cosas, explicadas abajo).</p>
 <h2>Retos con amigos</h2>
 <p>Si eliges crear o unirte a un reto (hasta 4 jugadores juegan el mismo nivel con un código de 5 letras), la app guarda en Google Cloud Firestore (Firebase, de Google), cifrado en tránsito:</p>
 <ul>
@@ -55,6 +55,19 @@
 </ul>
 <p>Solo lo ve quien tenga el código del reto (las personas a quienes tú se lo diste): no hay chat, no hay buscador de jugadores y los retos no se pueden listar. Se usa únicamente para armar la tabla del reto, no se vende ni se comparte con nadie, y se borra solo a los 14 días. Si no juegas retos, no se guarda nada de esto.</p>
 <p>El botón COMPARTIR manda el código del reto por la hoja de compartir del teléfono a la app que tú elijas: nosotros no recibimos ese mensaje.</p>
+<h2>Estadísticas y fallos (Firebase)</h2>
+<p>Para saber qué niveles gustan, dónde se abandona y qué falla, la app usa <strong>Google Analytics para Firebase</strong> y <strong>Firebase Crashlytics</strong>, dos servicios de Google. Nunca llevan tu nombre de jugador, el código de un reto ni ningún texto que escribas.</p>
+<p>Lo que se manda a Google Analytics, cifrado en tránsito:</p>
+<ul>
+<li>cuándo se abre la app, cuánto se usa y cuándo se actualiza;</li>
+<li>un <strong>número de instalación</strong> al azar que crea la app y el <strong>identificador de publicidad</strong> del teléfono;</li>
+<li>el modelo del teléfono, la versión de Android y de la app, el idioma y una <strong>ubicación aproximada</strong> (país o ciudad) que Google deduce de la dirección IP, sin GPS;</li>
+<li>de qué anuncio o enlace llegó la instalación, si vino de uno (el «install referrer» de Google Play);</li>
+<li>una lista cerrada de hechos del juego: que empezó o terminó una partida (nivel, modo, número de intento, si se ganó, estrellas y segundos), los pasos de la guía del primer nivel, si salió un anuncio o se vio un video con premio y para qué, los cofres, premios y misiones cobrados, las mejoras y edificios comprados con monedas, la medalla del final, si se vio el cartel del fin de semana y si se creó, se entró o se terminó un reto con amigos (nunca su código ni los nombres);</li>
+<li>dos datos generales: la calidad de dibujo que usa el teléfono y el nivel más alto ganado.</li>
+</ul>
+<p>Si la app se cierra por un error, o falla algo puntual (un video que no carga, el guardado, una pantalla o los gráficos 3D), Crashlytics manda un informe técnico: la traza del error, el modelo del teléfono, las versiones, la hora y un identificador de instalación propio de Crashlytics. Puede incluir los últimos hechos del juego de esa sesión (los de la lista de arriba), para entender qué pasó antes del error. Nunca lleva tu nombre de jugador ni el código de un reto.</p>
+<p>Google guarda estos datos según su política; los de Analytics se conservan como máximo 14 meses y los informes de Crashlytics, 90 días. No los vendemos ni los cruzamos con nada que te identifique.</p>
 <h2>Publicidad: Google AdMob</h2>
 <p>La app muestra dos tipos de anuncios de Google AdMob:</p>
 <ul>
@@ -72,16 +85,16 @@
 <p>Google usa estos datos para mostrar anuncios (personalizados, si lo permites), para medirlos y para prevenir el fraude. Cómo los trata Google se explica en <a href="https://policies.google.com/technologies/partner-sites">«Cómo utiliza Google la información de sitios web y aplicaciones que usan sus servicios»</a> y en la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>. Los anuncios se limitan a contenido apto para adolescentes (clasificación T).</p>
 <p>Los avisos de nuestros otros juegos que a veces aparecen en lugar de un anuncio son nuestros: se dibujan dentro de la app y no envían ningún dato. Si tocas uno, se abre Google Play.</p>
 <h2>Tu consentimiento</h2>
-<p>Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, antes de pedir el primer anuncio la app te muestra el formulario de consentimiento de Google (la plataforma de mensajes de privacidad de AdMob). Mientras no lo respondas, o si la elección no lo permite, la app no pide anuncios. Para volver a elegir, borra los datos de la app (Ajustes del teléfono → Apps → Hordazo → Almacenamiento → Borrar datos) y el formulario aparece de nuevo; ojo, eso también borra tu progreso.</p>
+<p>Si estás en el Espacio Económico Europeo, el Reino Unido o Suiza, antes de pedir el primer anuncio la app te muestra el formulario de consentimiento de Google (la plataforma de mensajes de privacidad de AdMob). Mientras no lo respondas, o si la elección no lo permite, la app no pide anuncios. Esa misma elección decide qué puede guardar y usar Google Analytics. Para volver a elegir, borra los datos de la app (Ajustes del teléfono → Apps → Hordazo → Almacenamiento → Borrar datos) y el formulario aparece de nuevo; ojo, eso también borra tu progreso.</p>
 <p>En cualquier país puedes restablecer o borrar el identificador de publicidad, o desactivar la personalización, en los ajustes de Android (Ajustes → Google → Anuncios, o Ajustes → Privacidad → Anuncios, según el teléfono). Sin identificador, los anuncios siguen saliendo, pero no personalizados.</p>
 <h2>Qué se guarda en el teléfono</h2>
 <p>Tu progreso (niveles, estrellas, monedas, mejoras del arsenal y de la fortaleza, misiones, premios y récord del modo infinito), tus preferencias (sonido, música y vibración) y, si juegas retos, el identificador al azar, tu nombre de jugador y los códigos de tus retos. Viven en el almacenamiento de la app: no se suben ni se sincronizan (salvo lo del reto, explicado arriba).</p>
 <h2>Permisos que pide la app</h2>
-<p>Internet (para los anuncios y los retos con amigos), vibración, el identificador de publicidad (para los anuncios) y las <strong>notificaciones</strong>, solo para avisarte una vez al día que tu premio está listo (Android te lo pregunta y puedes decir que no; el aviso se arma en el teléfono, no llega de ningún servidor). No pide micrófono, cámara, ubicación precisa ni acceso a tus archivos o contactos. Todo menos los retos se juega sin conexión; sin internet, simplemente no hay anuncios ni videos con premio.</p>
+<p>Internet (para los anuncios, las estadísticas y los retos con amigos), vibración, el identificador de publicidad (para los anuncios y las estadísticas) y las <strong>notificaciones</strong>, solo para avisarte una vez al día que tu premio está listo (Android te lo pregunta y puedes decir que no; el aviso se arma en el teléfono, no llega de ningún servidor). No pide micrófono, cámara, ubicación precisa ni acceso a tus archivos o contactos. Todo menos los retos se juega sin conexión; sin internet, simplemente no hay anuncios ni videos con premio.</p>
 <h2>Edad</h2>
 <p>Hordazo es un juego para mayores de 13 años. No está dirigido a menores de 13 y no recogemos a sabiendas datos de ellos. Si crees que un menor de 13 lo está usando, escríbenos y te ayudamos a borrar sus datos.</p>
 <h2>Cómo borrar los datos</h2>
-<p>Desinstala la app o borra sus datos: el progreso y las preferencias no tienen copia fuera del teléfono, así que se borran del todo. Los retos se borran solos a los 14 días; si quieres que borremos uno antes, escríbenos con su código. Lo que recogió el SDK de anuncios lo guarda Google según su política; puedes desvincularlo de ti restableciendo el identificador de publicidad.</p>
+<p>Desinstala la app o borra sus datos: el progreso y las preferencias no tienen copia fuera del teléfono, así que se borran del todo. Los retos se borran solos a los 14 días; si quieres que borremos uno antes, escríbenos con su código. Al borrar los datos de la app también se renueva el número de instalación de las estadísticas, y lo ya enviado queda sin relación con tu teléfono. Lo que recogieron el SDK de anuncios y las estadísticas lo guarda Google según su política; puedes desvincularlo de ti restableciendo el identificador de publicidad.</p>
 <h2>Cambios en esta política</h2>
 <p>Si una versión futura cambiara algo de esto, se actualiza este texto y la fecha de revisión de arriba.</p>
 <h2>Contacto</h2>
@@ -89,10 +102,10 @@
 </article>
 <article lang="en" data-idioma="en" hidden>
 <h1>Privacy policy</h1>
-<p class="fecha">Last reviewed: 2026-11-24</p>
-<p class="intro"><strong>The short version:</strong> Hordazo is free and funded by ads from Google AdMob. We do not ask you for any data, there is no account and no sign-up, and your progress stays saved on the phone. Only if you play a challenge with friends do your player name and your score in that challenge travel through a Google server (Firebase), and they are deleted automatically after 14 days. To show the ads, Google’s SDK collects some device data; here we explain which data and how to control it.</p>
+<p class="fecha">Last reviewed: 2026-12-08</p>
+<p class="intro"><strong>The short version:</strong> Hordazo is free and funded by ads from Google AdMob. We do not ask you for any data, there is no account and no sign-up, and your progress stays saved on the phone. Only if you play a challenge with friends do your player name and your score in that challenge travel through a Google server (Firebase), and they are deleted automatically after 14 days. To learn how the game is played and fix crashes, the app uses Google Analytics and Crashlytics (Firebase, by Google), without your name. To show the ads, Google’s SDK collects some device data; here we explain which data and how to control it.</p>
 <h2>What data we collect</h2>
-<p>We do not ask for your real name, age, email, phone number or contacts, and there is no sign-in. Hordazo has no analytics of its own. When you play the campaign, the daily challenge or the endless mode, nothing leaves the phone except what the ads need (below).</p>
+<p>We do not ask for your real name, age, email, phone number or contacts, and there is no sign-in. When you play the campaign, the daily challenge or the endless mode, the only things that leave the phone are the usage and crash statistics and what the ads need (both explained below).</p>
 <h2>Challenges with friends</h2>
 <p>If you choose to create or join a challenge (up to 4 players play the same level with a 5-letter code), the app stores in Google Cloud Firestore (Firebase, by Google), encrypted in transit:</p>
 <ul>
@@ -102,6 +115,19 @@
 </ul>
 <p>Only people who have the challenge code (the people you gave it to) can see it: there is no chat, no player search and challenges cannot be listed. It is used only to build the challenge's scoreboard, it is never sold or shared with anyone, and it is deleted automatically after 14 days. If you do not play challenges, none of this is stored.</p>
 <p>The SHARE button sends the challenge code through the phone's share sheet to the app you choose: we do not receive that message.</p>
+<h2>Statistics and crashes (Firebase)</h2>
+<p>To learn which levels people enjoy, where they quit and what breaks, the app uses <strong>Google Analytics for Firebase</strong> and <strong>Firebase Crashlytics</strong>, two Google services. They never carry your player name, a challenge code or any text you type.</p>
+<p>What is sent to Google Analytics, encrypted in transit:</p>
+<ul>
+<li>when the app is opened, how long it is used and when it is updated;</li>
+<li>a random <strong>installation number</strong> created by the app and the phone’s <strong>advertising ID</strong>;</li>
+<li>the phone model, the Android and app versions, the language and an <strong>approximate location</strong> (country or city) that Google derives from the IP address, without GPS;</li>
+<li>which ad or link the install came from, if any (Google Play’s install referrer);</li>
+<li>a closed list of game facts: that a match started or ended (level, mode, attempt number, whether it was won, stars and seconds), the steps of the first-level guide, whether an ad was shown or a rewarded video was watched and what for, chests, rewards and missions claimed, upgrades and buildings bought with coins, the final medal, whether the weekend banner was seen, and whether a challenge with friends was created, joined or finished (never its code or the names);</li>
+<li>two general facts: the drawing quality the phone uses and the highest level won.</li>
+</ul>
+<p>If the app closes because of an error, or something specific fails (a video that does not load, saving, a screen or the 3D graphics), Crashlytics sends a technical report: the error trace, the phone model, the versions, the time and Crashlytics’ own installation identifier. It may include the latest game facts of that session (those in the list above), to understand what happened before the error. It never carries your player name or a challenge code.</p>
+<p>Google keeps this data under its policy; Analytics data is kept for at most 14 months and Crashlytics reports for 90 days. We do not sell it or combine it with anything that identifies you.</p>
 <h2>Advertising: Google AdMob</h2>
 <p>The app shows two kinds of ads from Google AdMob:</p>
 <ul>
@@ -119,16 +145,16 @@
 <p>Google uses this data to show ads (personalised, if you allow it), to measure them and to prevent fraud. How Google handles it is explained in <a href="https://policies.google.com/technologies/partner-sites">“How Google uses information from sites or apps that use our services”</a> and in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Ads are limited to content suitable for teens (rating T).</p>
 <p>The notices for our other games that sometimes appear instead of an ad are ours: they are drawn inside the app and send no data. If you tap one, Google Play opens.</p>
 <h2>Your consent</h2>
-<p>If you are in the European Economic Area, the United Kingdom or Switzerland, before requesting the first ad the app shows you Google’s consent form (AdMob’s privacy &amp; messaging platform). Until you answer it, or if your choice does not allow it, the app does not request ads. To choose again, clear the app’s data (phone Settings → Apps → Hordazo → Storage → Clear data) and the form appears again; note that this also deletes your progress.</p>
+<p>If you are in the European Economic Area, the United Kingdom or Switzerland, before requesting the first ad the app shows you Google’s consent form (AdMob’s privacy &amp; messaging platform). Until you answer it, or if your choice does not allow it, the app does not request ads. That same choice decides what Google Analytics may store and use. To choose again, clear the app’s data (phone Settings → Apps → Hordazo → Storage → Clear data) and the form appears again; note that this also deletes your progress.</p>
 <p>In any country you can reset or delete the advertising ID, or turn off personalisation, in Android settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on the phone). Without the ID, ads still appear, but they are not personalised.</p>
 <h2>What is stored on the phone</h2>
 <p>Your progress (levels, stars, coins, arsenal and fortress upgrades, missions, rewards and endless-mode record), your preferences (sound, music and vibration) and, if you play challenges, the random identifier, your player name and your challenge codes. They live in the app's storage: they are not uploaded or synced (except for the challenge data explained above).</p>
 <h2>Permissions the app asks for</h2>
-<p>Internet (for ads and challenges with friends), vibration, the advertising ID (for ads) and <strong>notifications</strong>, only to tell you once a day that your reward is ready (Android asks you and you can say no; the reminder is built on the phone, it does not come from any server). It does not ask for the microphone, camera, precise location or access to your files or contacts. Everything except challenges works offline; without internet there are simply no ads and no rewarded videos.</p>
+<p>Internet (for ads, statistics and challenges with friends), vibration, the advertising ID (for ads and statistics) and <strong>notifications</strong>, only to tell you once a day that your reward is ready (Android asks you and you can say no; the reminder is built on the phone, it does not come from any server). It does not ask for the microphone, camera, precise location or access to your files or contacts. Everything except challenges works offline; without internet there are simply no ads and no rewarded videos.</p>
 <h2>Age</h2>
 <p>Hordazo is a game for ages 13 and up. It is not directed at children under 13 and we do not knowingly collect data from them. If you believe a child under 13 is using it, write to us and we will help you delete their data.</p>
 <h2>How to delete your data</h2>
-<p>Uninstall the app or clear its data: progress and preferences have no copy outside the phone, so they are deleted completely. Challenges are deleted automatically after 14 days; if you want us to delete one sooner, write to us with its code. What the ads SDK collected is kept by Google under its policy; you can unlink it from you by resetting the advertising ID.</p>
+<p>Uninstall the app or clear its data: progress and preferences have no copy outside the phone, so they are deleted completely. Challenges are deleted automatically after 14 days; if you want us to delete one sooner, write to us with its code. Clearing the app’s data also renews the installation number used for statistics, and what was already sent is no longer linked to your phone. What the ads SDK and the statistics collected is kept by Google under its policy; you can unlink it from you by resetting the advertising ID.</p>
 <h2>Changes to this policy</h2>
 <p>If a future version changes any of this, this text and the review date above are updated.</p>
 <h2>Contact</h2>
@@ -136,10 +162,10 @@
 </article>
 <article lang="pt" data-idioma="pt" hidden>
 <h1>Política de privacidade</h1>
-<p class="fecha">Última revisão: 2026-11-24</p>
-<p class="intro"><strong>Em resumo:</strong> Hordazo é grátis e é financiado por anúncios do Google AdMob. Nós não pedimos nenhum dado, não há conta nem cadastro, e seu progresso fica salvo no celular. Só se você jogar um desafio com amigos, seu nome de jogador e seus pontos nesse desafio passam por um servidor do Google (Firebase) e são apagados sozinhos após 14 dias. Para mostrar os anúncios, o SDK do Google coleta alguns dados do aparelho; aqui explicamos quais e como controlá-los.</p>
+<p class="fecha">Última revisão: 2026-12-08</p>
+<p class="intro"><strong>Em resumo:</strong> Hordazo é grátis e é financiado por anúncios do Google AdMob. Nós não pedimos nenhum dado, não há conta nem cadastro, e seu progresso fica salvo no celular. Só se você jogar um desafio com amigos, seu nome de jogador e seus pontos nesse desafio passam por um servidor do Google (Firebase) e são apagados sozinhos após 14 dias. Para saber como se joga e corrigir as falhas, o app usa o Google Analytics e o Crashlytics (Firebase, do Google), sem o seu nome. Para mostrar os anúncios, o SDK do Google coleta alguns dados do aparelho; aqui explicamos quais e como controlá-los.</p>
 <h2>Quais dados coletamos</h2>
-<p>Não pedimos nome real, idade, e-mail, telefone nem contatos, e não há login. Hordazo não tem análise própria. Jogando a campanha, o desafio do dia ou o modo infinito, nada sai do celular além do que os anúncios precisam (abaixo).</p>
+<p>Não pedimos nome real, idade, e-mail, telefone nem contatos, e não há login. Jogando a campanha, o desafio do dia ou o modo infinito, do celular só saem as estatísticas de uso e de falhas e o que os anúncios precisam (as duas coisas, explicadas abaixo).</p>
 <h2>Desafios com amigos</h2>
 <p>Se você criar ou entrar em um desafio (até 4 jogadores jogam a mesma fase com um código de 5 letras), o app guarda no Google Cloud Firestore (Firebase, do Google), criptografado em trânsito:</p>
 <ul>
@@ -149,6 +175,19 @@
 </ul>
 <p>Só vê quem tiver o código do desafio (as pessoas a quem você o passou): não há chat, nem busca de jogadores, e os desafios não podem ser listados. É usado apenas para montar o placar do desafio, não é vendido nem compartilhado com ninguém e é apagado sozinho após 14 dias. Se você não jogar desafios, nada disso é guardado.</p>
 <p>O botão COMPARTILHAR envia o código do desafio pela folha de compartilhamento do celular para o app que você escolher: nós não recebemos essa mensagem.</p>
+<h2>Estatísticas e falhas (Firebase)</h2>
+<p>Para saber de quais fases as pessoas gostam, onde desistem e o que falha, o app usa o <strong>Google Analytics para Firebase</strong> e o <strong>Firebase Crashlytics</strong>, dois serviços do Google. Eles nunca levam seu nome de jogador, o código de um desafio nem nenhum texto que você escreva.</p>
+<p>O que é enviado ao Google Analytics, criptografado em trânsito:</p>
+<ul>
+<li>quando o app é aberto, por quanto tempo é usado e quando é atualizado;</li>
+<li>um <strong>número de instalação</strong> aleatório criado pelo app e o <strong>ID de publicidade</strong> do celular;</li>
+<li>o modelo do celular, a versão do Android e do app, o idioma e uma <strong>localização aproximada</strong> (país ou cidade) que o Google deduz do endereço IP, sem GPS;</li>
+<li>de qual anúncio ou link veio a instalação, se veio de algum (o «install referrer» do Google Play);</li>
+<li>uma lista fechada de fatos do jogo: que uma partida começou ou terminou (fase, modo, número da tentativa, se foi vencida, estrelas e segundos), os passos do guia da primeira fase, se saiu um anúncio ou se um vídeo com prêmio foi visto e para quê, os baús, prêmios e missões resgatados, as melhorias e construções compradas com moedas, a medalha do final, se o aviso do fim de semana foi visto e se um desafio com amigos foi criado, acessado ou terminado (nunca o código nem os nomes);</li>
+<li>dois dados gerais: a qualidade de desenho que o celular usa e a fase mais alta vencida.</li>
+</ul>
+<p>Se o app fechar por um erro, ou se algo pontual falhar (um vídeo que não carrega, o salvamento, uma tela ou os gráficos 3D), o Crashlytics envia um relatório técnico: o rastro do erro, o modelo do celular, as versões, a hora e um identificador de instalação próprio do Crashlytics. Pode incluir os últimos fatos do jogo daquela sessão (os da lista acima), para entender o que aconteceu antes do erro. Nunca leva seu nome de jogador nem o código de um desafio.</p>
+<p>O Google guarda esses dados conforme a política dele; os do Analytics são mantidos por no máximo 14 meses e os relatórios do Crashlytics, por 90 dias. Não os vendemos nem os cruzamos com nada que identifique você.</p>
 <h2>Publicidade: Google AdMob</h2>
 <p>O app mostra dois tipos de anúncios do Google AdMob:</p>
 <ul>
@@ -166,16 +205,16 @@
 <p>O Google usa esses dados para mostrar anúncios (personalizados, se você permitir), para medi-los e para prevenir fraudes. Como o Google os trata está explicado em <a href="https://policies.google.com/technologies/partner-sites">«Como o Google usa as informações de sites ou apps que utilizam nossos serviços»</a> e na <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>. Os anúncios se limitam a conteúdo adequado para adolescentes (classificação T).</p>
 <p>Os avisos dos nossos outros jogos que às vezes aparecem no lugar de um anúncio são nossos: são desenhados dentro do app e não enviam nenhum dado. Se você tocar em um, o Google Play abre.</p>
 <h2>Seu consentimento</h2>
-<p>Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, antes de pedir o primeiro anúncio o app mostra o formulário de consentimento do Google (a plataforma de mensagens de privacidade do AdMob). Enquanto você não responder, ou se a escolha não permitir, o app não pede anúncios. Para escolher de novo, apague os dados do app (Configurações do celular → Apps → Hordazo → Armazenamento → Limpar dados) e o formulário aparece de novo; atenção, isso também apaga seu progresso.</p>
+<p>Se você está no Espaço Econômico Europeu, no Reino Unido ou na Suíça, antes de pedir o primeiro anúncio o app mostra o formulário de consentimento do Google (a plataforma de mensagens de privacidade do AdMob). Enquanto você não responder, ou se a escolha não permitir, o app não pede anúncios. Essa mesma escolha decide o que o Google Analytics pode guardar e usar. Para escolher de novo, apague os dados do app (Configurações do celular → Apps → Hordazo → Armazenamento → Limpar dados) e o formulário aparece de novo; atenção, isso também apaga seu progresso.</p>
 <p>Em qualquer país você pode redefinir ou excluir o ID de publicidade, ou desativar a personalização, nas configurações do Android (Configurações → Google → Anúncios, ou Configurações → Privacidade → Anúncios, conforme o celular). Sem o ID, os anúncios continuam aparecendo, mas não personalizados.</p>
 <h2>O que fica salvo no celular</h2>
 <p>Seu progresso (fases, estrelas, moedas, melhorias do arsenal e da fortaleza, missões, prêmios e recorde do modo infinito), suas preferências (som, música e vibração) e, se você jogar desafios, o identificador aleatório, seu nome de jogador e os códigos dos seus desafios. Ficam no armazenamento do app: não são enviados nem sincronizados (exceto os dados do desafio, explicados acima).</p>
 <h2>Permissões que o app pede</h2>
-<p>Internet (para os anúncios e os desafios com amigos), vibração, o ID de publicidade (para os anúncios) e as <strong>notificações</strong>, só para avisar uma vez por dia que seu prêmio está pronto (o Android pergunta e você pode dizer não; o aviso é montado no celular, não vem de nenhum servidor). Não pede microfone, câmera, localização precisa nem acesso aos seus arquivos ou contatos. Tudo, exceto os desafios, funciona sem conexão; sem internet, simplesmente não há anúncios nem vídeos premiados.</p>
+<p>Internet (para os anúncios, as estatísticas e os desafios com amigos), vibração, o ID de publicidade (para os anúncios e as estatísticas) e as <strong>notificações</strong>, só para avisar uma vez por dia que seu prêmio está pronto (o Android pergunta e você pode dizer não; o aviso é montado no celular, não vem de nenhum servidor). Não pede microfone, câmera, localização precisa nem acesso aos seus arquivos ou contatos. Tudo, exceto os desafios, funciona sem conexão; sem internet, simplesmente não há anúncios nem vídeos premiados.</p>
 <h2>Idade</h2>
 <p>Hordazo é um jogo para maiores de 13 anos. Não é dirigido a menores de 13 e não coletamos dados deles conscientemente. Se você acha que um menor de 13 está usando, escreva para nós e ajudamos a apagar os dados.</p>
 <h2>Como apagar os dados</h2>
-<p>Desinstale o app ou apague os dados dele: o progresso e as preferências não têm cópia fora do celular, então são apagados por completo. Os desafios são apagados sozinhos após 14 dias; se quiser que apaguemos um antes, escreva para nós com o código. O que o SDK de anúncios coletou fica com o Google conforme a política dele; você pode desvinculá-lo de você redefinindo o ID de publicidade.</p>
+<p>Desinstale o app ou apague os dados dele: o progresso e as preferências não têm cópia fora do celular, então são apagados por completo. Os desafios são apagados sozinhos após 14 dias; se quiser que apaguemos um antes, escreva para nós com o código. Ao apagar os dados do app, o número de instalação das estatísticas também é renovado, e o que já foi enviado deixa de estar ligado ao seu celular. O que o SDK de anúncios e as estatísticas coletaram fica com o Google conforme a política dele; você pode desvinculá-lo de você redefinindo o ID de publicidade.</p>
 <h2>Mudanças nesta política</h2>
 <p>Se uma versão futura mudar algo disto, este texto e a data de revisão acima são atualizados.</p>
 <h2>Contato</h2>
